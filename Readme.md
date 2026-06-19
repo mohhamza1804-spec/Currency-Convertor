@@ -21,7 +21,7 @@ A simple and responsive Currency Converter web application built using HTML, CSS
 
 Enter an amount, select currencies, and instantly get the converted value.
 
-## 🎯 Learning Objectives
+## Learning Objectives
 
 This project was created to practice:
 
