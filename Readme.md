@@ -1,6 +1,11 @@
-# Currency Converter
+## Currency Converter
 
 A simple and responsive Currency Converter web application built using HTML, CSS, and JavaScript. This project allows users to convert currencies quickly using real-time exchange rates through an API.
+
+## Live Demo
+
+ Try it here:
+https://mohhamza1804-spec.github.io/Currency-Convertor/
 
 ## Features
 
